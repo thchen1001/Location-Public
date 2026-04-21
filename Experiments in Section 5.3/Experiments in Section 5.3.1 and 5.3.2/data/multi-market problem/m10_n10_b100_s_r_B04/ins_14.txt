@@ -1,0 +1,32 @@
+10 10
+52.76534 1.68281 42.62387 9.75542 20.33343 15.55293 69.62189 38.99889 37.59117 66.10431
+19 17 2 4 18 18 7 15 16 19
+20 16 19 20 8 1 14 11 2 6
+14 5 7 20 11 13 3 13 13 5
+0 5 16 5 20 0 4 4 13 19
+20 1 0 13 18 7 4 8 11 8
+0 4 8 16 13 17 20 15 11 13
+13 9 12 0 4 13 20 19 6 11
+7 14 17 4 3 10 20 9 6 8
+8 19 7 7 1 13 20 16 4 12
+5 5 9 5 2 14 12 1 19 16
+NegExponentialFunction
+44.44538
+NegExponentialFunction
+54.65425
+NegExponentialFunction
+55.26251
+NegExponentialFunction
+43.44043
+NegExponentialFunction
+44.84112
+NegExponentialFunction
+56.13142
+NegExponentialFunction
+49.15303
+NegExponentialFunction
+44.83227
+NegExponentialFunction
+58.47568
+NegExponentialFunction
+41.49859

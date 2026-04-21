@@ -1,0 +1,17 @@
+5 10
+3.40192 6.22501 6.34807 4.88625 5.37792 5.99446 5.72551 1.50292 6.19297 7.75910
+1 5 6 3 5 4 3 3 5 3
+5 2 1 2 5 1 5 4 2 3
+1 0 5 5 1 2 2 2 1 4
+3 2 4 3 3 5 4 0 4 3
+3 7 0 2 1 4 1 2 4 5
+NegExponentialFunction
+51.63355
+NegExponentialFunction
+42.94030
+NegExponentialFunction
+56.25970
+NegExponentialFunction
+47.32519
+NegExponentialFunction
+51.25847
